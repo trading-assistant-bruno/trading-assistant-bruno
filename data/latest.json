@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-03T21:59:15.463276+01:00",
+  "generated_at": "2026-12-04T11:39:11.022512+01:00",
   "version": "1.4.1",
   "regime": {
     "color": "ROUGE",
     "score": 20,
     "details": {
       "QQQ": {
-        "close": 672.23,
+        "close": 672.16,
         "above_sma50": false,
         "above_sma200": false,
         "sma50_rising": false
       },
       "SPY": {
-        "close": 739.29,
+        "close": 739.18,
         "above_sma50": false,
         "above_sma200": true,
         "sma50_rising": false
       },
       "^IXIC": {
-        "close": 24776.83,
+        "close": 24773.02,
         "above_sma50": false,
         "above_sma200": false,
         "sma50_rising": false
       },
       "VIX": {
-        "close": 18.65,
+        "close": 20.61,
         "below_limit": true,
         "limit": 25.0
       }
     },
     "new_positions_allowed": 0
   },
-  "eurusd": 1.0817,
+  "eurusd": 1.08,
   "spy_returns": {
     "perf_6m_pct": -1.87,
     "perf_12m_pct": 9.63
