@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-04T11:39:11.022512+01:00",
+  "generated_at": "2026-12-05T03:54:11.532578+01:00",
   "version": "1.4.1",
   "regime": {
     "color": "ROUGE",
-    "score": 20,
+    "score": 10,
     "details": {
       "QQQ": {
-        "close": 672.16,
+        "close": 654.41,
         "above_sma50": false,
         "above_sma200": false,
         "sma50_rising": false
       },
       "SPY": {
-        "close": 739.18,
+        "close": 728.08,
         "above_sma50": false,
-        "above_sma200": true,
+        "above_sma200": false,
         "sma50_rising": false
       },
       "^IXIC": {
-        "close": 24773.02,
+        "close": 24186.78,
         "above_sma50": false,
         "above_sma200": false,
         "sma50_rising": false
       },
       "VIX": {
-        "close": 20.61,
+        "close": 21.67,
         "below_limit": true,
         "limit": 25.0
       }
     },
     "new_positions_allowed": 0
   },
-  "eurusd": 1.08,
+  "eurusd": 1.0813,
   "spy_returns": {
-    "perf_6m_pct": -1.87,
-    "perf_12m_pct": 9.63
+    "perf_6m_pct": -0.78,
+    "perf_12m_pct": 7.61
   },
   "rs_rank_definition": "Percentile momentum interne 1-99, non équivalent au rating IBD propriétaire",
   "funnel": {
