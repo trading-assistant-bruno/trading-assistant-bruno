@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T03:40:09.276117+01:00",
+  "generated_at": "2026-12-23T02:23:07.323968+01:00",
   "version": "1.4.1",
   "regime": {
     "color": "ROUGE",
-    "score": 30,
+    "score": 20,
     "details": {
       "QQQ": {
         "close": 677.99,
@@ -18,20 +18,20 @@
         "sma50_rising": false
       },
       "^IXIC": {
-        "close": 25017.28,
-        "above_sma50": true,
+        "close": 24745.98,
+        "above_sma50": false,
         "above_sma200": false,
         "sma50_rising": false
       },
       "VIX": {
-        "close": 17.0,
+        "close": 17.35,
         "below_limit": true,
         "limit": 25.0
       }
     },
     "new_positions_allowed": 0
   },
-  "eurusd": 1.0693,
+  "eurusd": 1.0697,
   "spy_returns": {
     "perf_6m_pct": 0.29,
     "perf_12m_pct": 9.65
